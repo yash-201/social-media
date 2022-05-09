@@ -1,8 +1,13 @@
 node_modules
-.env
 
 images/*
 !images/avatar.jpeg
+!images/post
 
 images/post/*
-!images/post/avatar.jpeg
+!images/post/post.jpeg
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
